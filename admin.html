@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loginBox">
+  <h2>🔐 Admin Login</h2>
+  <input id="password" type="password" placeholder="Enter password">
+  <br><br>
+  <button onclick="login()">Login</button>
+</div>
+
+<div id="adminPanel" style="display:none">
+  <h1>✍️ Add Blog Post</h1>
+
+  <input id="title" placeholder="Post title"><br><br>
+  <textarea id="content" placeholder="Write your blog"></textarea><br><br>
+  <button onclick="addPost()">Publish</button>
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>
